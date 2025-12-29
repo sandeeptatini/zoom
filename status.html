@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        border:2px solid black;
+        border-radius: 20px;
+        padding: 10px;
+        font-size: 30px;
+        display: flex;
+        width:95%;
+        height: auto;
+        gap:20px;
+        text-align: center;
+        background-color: black;
+        justify-content: center;
+    }
+    .child-1, .child-2, .child-3, .child-4, .child-5, .child-6, .child-7, .child-8, .child-9, .child-10{
+        cursor: pointer;
+       color: grey;
+    }
+    .container-2 {
+    display: flex;
+    justify-content: flex-start;
+    font-size: large;
+    background-color: chartreuse;
+    border: 1px solid black;
+    border-radius: 0 0 0 20px;
+    width: 30%;
+    padding: 10px;
+     height: 25px;
+    }
+    .container-2,.child-12,.child-11, .child-13{
+        text-align: center;
+        color:black;
+    }
+   .container-3 {
+    font-size: large;
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 0 0px 20px 0px;
+    width: 20%;
+    padding: 10px;
+    height: 25px;
+    text-align: center;
+    color: white;
+}
+.main-container {
+    display: flex;         
+    align-items: center;
+    margin-left: 270px;
+}
+</style>
+<body>
+    <div class="container">
+    <div class="child-1"><ion-icon name="mic-off-outline"></ion-icon>&nbsp;&nbsp;<ion-icon name="chevron-down-outline"></ion-icon><br>Unmute</div>
+    <div class="child-2"><ion-icon name="videocam-outline"></ion-icon>&nbsp;&nbsp;<ion-icon name="chevron-down-outline"></ion-icon><br>Start Video</div>
+    <div class="child-3"><ion-icon name="shield-half-outline"></ion-icon><br>Security</div>
+    <div class="child-4"><ion-icon name="people-outline"></ion-icon><sup>20</sup><br>Participants</div>
+    <div class="child-5"><ion-icon name="chatbubble-outline"></ion-icon><br>Chat</div>
+    <div class="child-6"><ion-icon name="stats-chart-outline"></ion-icon><br>Polling</div>
+    <div class="child-7"><ion-icon name="arrow-up-outline"></ion-icon><br>Share Screen</div>
+    <div class="child-8"><ion-icon name="pause-circle-outline"></ion-icon><br>Pause</div>
+    <div class="child-9"><ion-icon name="brush-outline"></ion-icon><br>Annotate</div>
+    <div class="child-10"><ion-icon name="ellipsis-horizontal-outline"></ion-icon><br>More</div>
+    </div>
+    <div class="main-container">
+    <div class="container-2">
+        <div class="child-11"><ion-icon name="arrow-undo-outline"></ion-icon></div>
+        <div class="child-12">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You are Sharing Screen</div>
+        <div class="child-13">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<ion-icon name="mic-off-outline"></ion-icon></div>
+        <div class="child-14"><ion-icon name="shield-checkmark-outline"></ion-icon></div>
+    </div>
+        <div class="container-3">
+        <div class="child-15"><ion-icon name="square-outline"></ion-icon> Stop Shaing</div>
+    </div>
+    </div>
+</body>
+</html>
