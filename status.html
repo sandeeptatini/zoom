@@ -8,54 +8,94 @@
     <title>Document</title>
 </head>
 <style>
-    .container{
-        border:2px solid black;
-        border-radius: 20px;
-        padding: 10px;
-        font-size: 30px;
-        display: flex;
-        width:95%;
-        height: auto;
-        gap:20px;
-        text-align: center;
-        background-color: black;
-        justify-content: center;
-    }
-    .child-1, .child-2, .child-3, .child-4, .child-5, .child-6, .child-7, .child-8, .child-9, .child-10{
-        cursor: pointer;
-       color: grey;
-    }
-    .container-2 {
+    * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.container {
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 20px;
     display: flex;
-    justify-content: flex-start;
-    font-size: large;
+    flex-wrap: wrap;            
+    gap: 15px;
+    text-align: center;
+    background-color: black;
+    justify-content: center;
+    width: 80%;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.container > div {
+    min-width: 70px;
+    color: grey;
+    cursor: pointer;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    width: 55%;
+    margin-top: 0px;
+    flex-wrap: nowrap; 
+    margin-left: 250px;
+}
+
+.container-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
     background-color: chartreuse;
     border: 1px solid black;
     border-radius: 0 0 0 20px;
-    width: 30%;
-    padding: 10px;
-     height: 25px;
-    }
-    .container-2,.child-12,.child-11, .child-13{
-        text-align: center;
-        color:black;
-    }
-   .container-3 {
-    font-size: large;
+    width: 70%;                  
+    padding: 8px;
+    height: auto;
+    gap: 8px;
+}
+
+.container-3 {
+    font-size: 14px;
     background-color: red;
     border: 1px solid black;
-    border-radius: 0 0px 20px 0px;
-    width: 20%;
-    padding: 10px;
-    height: 25px;
+    border-radius: 0 0 20px 0;
+    width: 30%;                
+    padding: 8px;
+    height: auto;
     text-align: center;
     color: white;
 }
-.main-container {
-    display: flex;         
-    align-items: center;
-    margin-left: 270px;
+@media (max-width: 768px) {
+    .container {
+        font-size: 14px;
+    }
+
+    .container > div {
+        min-width: 60px;
+    }
+
+    .container-2 {
+        width: 100%;
+        border-radius: 0 0 20px 20px;
+        font-size: 13px;
+    }
+
+    .container-3 {
+        width: 100%;
+        border-radius: 20px;
+    }
 }
+
 </style>
 <body>
     <div class="container">
